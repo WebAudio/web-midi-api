@@ -1086,7 +1086,8 @@
                 <dd>
                   The time at which to begin sending the data to the port (as a
                   {{DOMHighResTimeStamp}} - a number of milliseconds measured
-                  relative to the navigation start of the document). If
+                  relative to the [=environment settings object/time origin=]
+                  of [=this=]'s [=relevant settings object=]). If
                   <code>timestamp</code> is set to zero (or another time in the
                   past), the data is to be sent as soon as possible. Multiple
                   calls to <code>send()</code> with the same timestamp must
