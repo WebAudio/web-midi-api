@@ -343,7 +343,10 @@
               <li>
                 <p>
                   <em><b>success</b></em>: Let <var>access</var> be a new
-                  {{MIDIAccess}} object. (It is possible to call
+                  {{MIDIAccess}} object. Initialize <var>access</var>'s
+                  {{MIDIAccess/sysexEnabled}} attribute to the value of
+                  <var>descriptor</var>'s {{MidiPermissionDescriptor/sysex}}
+                  member. (It is possible to call
                   requestMIDIAccess() multiple times; this may prompt the user
                   multiple times, so it may not be best practice, and the same
                   instance of MIDIAccess will not be returned each time).
