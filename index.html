@@ -525,8 +525,8 @@
           </dt>
           <dd>
             <p>
-              The handler called when a new port is connected or an existing
-              port changes the state attribute.
+              The handler called when a new port becomes available or an
+              existing port changes its state or connection.
             </p>
             <p>
               This [=event handler=], of type "statechange", MUST be
@@ -540,13 +540,14 @@
               should remove any {{onstatechange}} listeners.
             </p>
             <p id="event-midiaccess-statechange">
-              Whenever a previously unavailable MIDI port becomes available for
-              use, or an existing port changes the state attribute, the user
-              agent SHOULD run the following steps:
+              When an existing port changes its state, the
+              <a href="#event-midiport-statechange">steps for that port</a>
+              also notify the {{MIDIAccess}}. Whenever a new MIDI port
+              becomes available, the user agent SHOULD run the following steps:
             </p>
             <ol>
               <li>Let |port:MIDIPort| be the {{MIDIPort}} corresponding to the
-              newly-available, or the existing port.
+              new port.
               </li>
               <li>
                 [=Fire an event=] named "statechange" at the {{MIDIAccess}},
