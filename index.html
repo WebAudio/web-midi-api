@@ -852,12 +852,9 @@
               other applications can gain access to devices.
             </p>
             <p>
-              When invoked, this method returns a Promise object representing a
-              request for access to the given MIDI port on the user's system.
-              When the port has been closed (and therefore, in exclusive access
-              systems, the port is available to other applications), the vended
-              Promise is resolved. If the port is disconnected, the Promise is
-              rejected.
+              When invoked, this method returns a Promise that resolves with
+              the {{MIDIPort}} once its connection is closed. This also applies
+              if the device is disconnected or the port is already closed.
             </p>
             <p>
               Multiple calls to <code>close()</code> are allowed even
